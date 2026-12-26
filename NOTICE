@@ -1,0 +1,10 @@
+AppRook
+Copyright 2026 Muharrem Uğurelli
+
+The runtime setup, shutdown and HTTP routing in this example adapt the
+AppRook 0.2.0 cluster EventBus and REST examples under Apache License 2.0.
+https://approok.com/docs/0.2.0/topics/eventbus/
+https://approok.com/docs/0.2.0/topics/quick-start/
+
+This source distribution contains no bundled AppRook binaries.
+See THIRD_PARTY_NOTICES.md for information about the upstream components.

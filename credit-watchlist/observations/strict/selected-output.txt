@@ -1,0 +1,15 @@
+local caller=28246 screenHandler=28246 reportHandler=28246
+split caller=28246 screenHandler=28292 reportHandler=28292
+[2026-12-26 9:33:01:860] [ERROR] -> Communication socket connection was closed -> /127.0.0.1:60960
+[2026-12-26 9:33:01:893] [ERROR] -> Communication socket connection was closed -> /127.0.0.1:40936
+[2026-12-26 9:33:03:979] [ERROR] -> Communication socket connection was closed -> /127.0.0.1:40920
+	org.opentest4j.AssertionFailedError: GET /watchlist ==> expected: <[C102,1000000,900000, C103,1000000,900001]> but was: <[C103,1000000,900001]>
+	org.opentest4j.AssertionFailedError: report.csv ==> expected: <[C102,1000000,900000, C103,1000000,900001]> but was: <[C103,1000000,900001]>
+	org.opentest4j.AssertionFailedError: GET /watchlist ==> expected: <[C102,1000000,900000, C103,1000000,900001]> but was: <[C103,1000000,900001]>
+	org.opentest4j.AssertionFailedError: report.csv ==> expected: <[C102,1000000,900000, C103,1000000,900001]> but was: <[C103,1000000,900001]>
+	org.opentest4j.AssertionFailedError: GET /watchlist ==> expected: <[C102,1000000,900000, C103,1000000,900001]> but was: <[C103,1000000,900001]>
+	org.opentest4j.AssertionFailedError: report.csv ==> expected: <[C102,1000000,900000, C103,1000000,900001]> but was: <[C103,1000000,900001]>
+	org.opentest4j.AssertionFailedError: GET /watchlist ==> expected: <[C102,1000000,900000, C103,1000000,900001]> but was: <[C103,1000000,900001]>
+	org.opentest4j.AssertionFailedError: report.csv ==> expected: <[C102,1000000,900000, C103,1000000,900001]> but was: <[C103,1000000,900001]>
+[ERROR] Tests run: 2, Failures: 2, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE

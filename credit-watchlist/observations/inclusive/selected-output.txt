@@ -1,0 +1,9 @@
+local caller=28490 screenHandler=28490 reportHandler=28490
+local GET /watchlist and report.csv verified: [C102,1000000,900000, C103,1000000,900001]
+split caller=28490 screenHandler=28536 reportHandler=28536
+split GET /watchlist and report.csv verified: [C102,1000000,900000, C103,1000000,900001]
+[2026-12-26 9:33:29:326] [ERROR] -> Communication socket connection was closed -> /127.0.0.1:37294
+[2026-12-26 9:33:29:339] [ERROR] -> Communication socket connection was closed -> /127.0.0.1:47454
+[2026-12-26 9:33:31:442] [ERROR] -> Communication socket connection was closed -> /127.0.0.1:53086
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
